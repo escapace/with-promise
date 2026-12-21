@@ -25,8 +25,8 @@ importers:
         specifier: 21.3.0
         version: 21.3.0
       '@escapace/pnpm-pack':
-        specifier: 0.9.2
-        version: 0.9.2(@pnpm/logger@1100.0.0)(bare-buffer@3.7.4)
+        specifier: 0.9.3
+        version: 0.9.3(@pnpm/logger@1100.0.0)(bare-buffer@3.7.4)
       '@escapace/syncpack-configuration':
         specifier: 0.3.0
         version: 0.3.0(syncpack@15.5.0)
@@ -366,9 +366,9 @@ packages:
       coastal: ^0.4.0
       es-toolkit: ^1.45.1
 
-  '@escapace/pnpm-pack@0.9.2':
-    resolution: {integrity: sha512-tRvaK7zi/SwOXZZfb08g5J1e9WyvEcHxSTfirPKHRZRvqQriEyNjQFXlUtz+eDGFYmDQsqMlzqvpGMEfN0znFg==}
-    engines: {node: '>=24'}
+  '@escapace/pnpm-pack@0.9.3':
+    resolution: {integrity: sha512-q4KdTYALAfwIarVZhi1b3jci4u5Yp28ocDxTiCSGF7NSORUEP7BKPYZl2i9/+1AcQPAYEW45/luXxkVUX5hdIQ==}
+    engines: {node: '>=26'}
     hasBin: true
 
   '@escapace/reconcile@0.1.0':
@@ -3434,7 +3434,7 @@ snapshots:
       coastal: 0.4.0
       es-toolkit: 1.54.0
 
-  '@escapace/pnpm-pack@0.9.2(@pnpm/logger@1100.0.0)(bare-buffer@3.7.4)':
+  '@escapace/pnpm-pack@0.9.3(@pnpm/logger@1100.0.0)(bare-buffer@3.7.4)':
     dependencies:
       '@pnpm/lockfile.fs': 1100.2.20(@pnpm/logger@1100.0.0)
       archiver: 8.0.0(bare-buffer@3.7.4)
